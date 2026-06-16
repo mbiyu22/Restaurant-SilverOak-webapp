@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<div class="homecards">
+
+        <div class="menu1">
+            <h2>Our Dishes</h2>
+            <p>
+                Our menu is carefully crafted to offer 
+                a delightful selection of dishes prepared
+                with fresh, high-quality ingredients.From 
+                local favorites to international cuisine, 
+                every meal is designed to satisfy different 
+                tastes and preferences.
+            </p>
+            
+            <a href="{% url 'menu' %}">
+                <img class="image" src="{% static 'img/menu.jpg'%}">
+            </a>
+        </div>
+        <div class="reservation1">
+            <h2>Table Reservations</h2>
+            <p>
+                We welcome you 
+                to reserve your table or stay with ease through our
+                simple and efficient reservation system. Whether
+             you are planning a romantic dinner, a family 
+                gathering, or a special event, our team is ready
+                to ensure everything is prepared for your arrival.
+                 </p>
+            
+            <a href="{% url 'reserve' %}">
+                <img class="image" src="{% static 'img/reservee.jpg'%}">
+            </a>
+        </div>
+        <div class="location">
+            <h2>Our Location</h2>
+            <p>
+                Our hotel is conveniently located in 
+                a prime area that offers easy access
+                to key city attractions, business centers,
+                and transport facilities. Guests can enjoy
+                a peaceful and comfortable environment while 
+                still being close to shopping malls, entertainment
+                spots, and cultural landmarks. </p>
+           
+            <a href="https://www.google.com/maps/place/Multimedia+University+of+Kenya/@-1.3850366,36.7711668,3349m/data=!3m1!1e3!4m6!3m5!1s0x182f059ba53cc253:0x84f65413371bebb!8m2!3d-1.382264!4d36.76848!16s%2Fm%2F0cr58jq?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D" target="blank_">
+                <img class="image" src="{% static 'img/location.jpg'%}">
+            </a>    
+        </div>
+</div>   
+{% endblock %}

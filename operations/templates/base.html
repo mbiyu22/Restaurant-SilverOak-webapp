@@ -1,0 +1,28 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Oak Restaurant</title>
+   <script src="https://kit.fontawesome.com/bbac2b906d.js" crossorigin="anonymous"></script>
+    
+    <link
+      rel="preload"
+      as="style"
+      href="{% static 'css/base.css' %}"
+      onload="this.rel = 'stylesheet'"
+    />
+    
+</head>
+
+    {% include 'partials/header.html' %}
+     
+    <main>{% block content %} {% endblock %}</main>
+ 
+    {% include 'partials/footer.html' %}
+    
+
+</body>
+</html>

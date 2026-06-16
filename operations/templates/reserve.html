@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<div class="formation">
+    <h2>Table Reservations Schedule</h2>
+    <form method="post" class="reservation_form">
+        {% csrf_token %}
+        {{form.as_p}}
+        <input type="submit" text="Submit">
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h2 class="menuheading">Silver Menu</h2>
+<div class="cards">
+
+    {% for items in menu %}
+
+    <div class="menuDetails">
+
+        <div class="menucard">
+            <h3>{{ items.menuItem }}</h3>
+            <div class="description">
+                <p class="menuDesc">Description</p>
+                <p class="desc">{{items.description}}</p>
+            </div>
+            {% if items.image %}
+                <img src="{{ items.image.url}}"/>
+            {% endif %}
+             <p class="price">Price: {{items.price}} Ksh</p>
+        </div>    
+    </div>
+
+
+    {% endfor %}
+</div>
+
+{% endblock %}
